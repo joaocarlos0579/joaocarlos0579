@@ -9,7 +9,7 @@
 
 <img src="./assets/titulo-tecnologias.svg" height="44" alt="Tecnologias que já utilizei no meu dia a dia" />
 
-<img src="./assets/tecnologias.svg" width="100%" alt="Delphi RAD Studio, PHP, C#, HTML5, CSS3, JavaScript, TypeScript e Node.js" />
+<img src="./assets/tecnologias.svg" width="100%" alt="Delphi RAD Studio, PHP, C#, HTML5, CSS3, JavaScript, TypeScript, Node.js, Kotlin, Python, PowerShell e Dockerfile" />
 
 <p align="center">
   <a href="https://github.com/joaocarlos0579">
